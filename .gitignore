@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pkl
+*.pdf
+*.docx
+*.png
+*.xlsx
+.DS_Store
+.vscode/
